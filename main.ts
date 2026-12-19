@@ -1,3 +1,10 @@
+// Kestrel Ridge — Dawn Mail Run, entered in make.fun's best flight game bounty
+// (best-flight-game-20261219-1200). The game under game/ is a dawn valley mail run:
+// ring threading, parcel drops and a graded precision landing, flown from a chase
+// camera or a lit six-gauge cockpit, rendered by a small software-3D canvas engine
+// with no libraries and no network requests. This entrypoint hands that game in:
+// it copies game/ and screenshots/ to the output directory and writes dossier.json
+// with the vendored make.fun library, exactly as the kit's starter does below.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and

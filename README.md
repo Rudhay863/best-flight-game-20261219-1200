@@ -1,5 +1,11 @@
 # Kestrel Ridge — Dawn Mail Run
 
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/Rudhay863/best-flight-game-20261219-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/Rudhay863/best-flight-game-20261219-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
+Entered in the make.fun [best flight game bounty](https://make.fun/bounty/best-flight-game-20261219-1200).
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-d9a441)
 ![HTML5 canvas](https://img.shields.io/badge/HTML5-canvas-2e4a38)
 ![No build step](https://img.shields.io/badge/build-none-b5502a)
